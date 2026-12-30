@@ -10,7 +10,7 @@
   /* -------------------------------------------------------------------
      1. DỮ LIỆU DỰ TRÙ KINH PHÍ (Đúng theo Kế hoạch 11/KHLT/ĐQYT–NVTK)
      ------------------------------------------------------------------- */
-  const TOTAL_BUDGET = 344500000;
+  const TOTAL_BUDGET = 394500000;
 
   const budgetItems = [
     {
@@ -26,7 +26,7 @@
       id: 2,
       category: "gian-hang",
       categoryLabel: "Gian hàng & Văn hóa",
-      title: "Gian hàng FM Style tài trợ quy đổi (áo quần/túi quà)",
+      title: "Gian hàng FM Style tài trợ (áo quần hoặc túi quà tặng)",
       unit: "1 gói (quy đổi)",
       amount: 100000000,
       note: "Quần áo mới phát miễn phí không cần tem phiếu hoặc trao theo suất trên sân khấu."
@@ -36,15 +36,15 @@
       category: "qua",
       categoryLabel: "Quà & Lì xì",
       title: "Bì lì xì",
-      unit: "100 bì × 500.000đ",
-      amount: 50000000,
+      unit: "100 bì × 1.000.000đ",
+      amount: 100000000,
       note: "Dự kiến phối hợp cùng Nhóm từ thiện Nhớ Về Tam Kỳ (Tam Ky Project) trao bệnh nhân đặc biệt khó khăn."
     },
     {
       id: 4,
       category: "gian-hang",
       categoryLabel: "Gian hàng & Văn hóa",
-      title: "Ẩm thực dân gian, đồ gia dụng, áo quần (không cần phiếu)",
+      title: "Ẩm thực dân gian, đồ gia dụng, áo quần (Phục vụ không cần phiếu)",
       unit: "5 gian × 3.000.000đ",
       amount: 15000000,
       note: "Phục vụ miễn phí cho khoảng 500 – 700 lượt thân nhân và người bệnh tham gia phiên chợ."
@@ -62,19 +62,19 @@
       id: 6,
       category: "hau-can",
       categoryLabel: "Hậu cần & Tổ chức",
-      title: "Nhà bạt, sân khấu",
+      title: "Trang thiết bị âm thanh, ánh sáng",
       unit: "1 gói",
-      amount: 7000000,
-      note: "Dựng rạp che nắng mưa và sân khấu chính tại Sảnh Khu nhà 7 tầng, BVĐK Quảng Nam."
+      amount: 5000000,
+      note: "Phục vụ lễ khai mạc, trao lì xì và giao lưu văn nghệ Xuân."
     },
     {
       id: 7,
       category: "hau-can",
       categoryLabel: "Hậu cần & Tổ chức",
-      title: "Trang thiết bị âm thanh, ánh sáng",
+      title: "Nhà bạt, sân khấu",
       unit: "1 gói",
-      amount: 5000000,
-      note: "Phục vụ lễ khai mạc, trao lì xì và giao lưu văn nghệ Xuân."
+      amount: 7000000,
+      note: "Dựng rạp che nắng mưa và sân khấu chính tại Sảnh Khu nhà 7 tầng, BVĐK Quảng Nam."
     },
     {
       id: 8,
@@ -83,25 +83,25 @@
       title: "Chi phí truyền thông",
       unit: "1 gói",
       amount: 5000000,
-      note: "In ấn ấn phẩm, trang trí gian hàng, sân khấu và nhân công tháo ráp sự kiện."
+      note: "In ấn, trang trí gian hàng, sân khấu và nhân công tháo ráp sự kiện."
     },
     {
       id: 9,
-      category: "gian-hang",
-      categoryLabel: "Gian hàng & Văn hóa",
-      title: "Hoạt náo, bong bóng tạo hình tặng trẻ em",
-      unit: "1 gói",
-      amount: 1000000,
-      note: "Trang trí hội chợ, hoạt náo và phát bong bóng tạo hình miễn phí cho bệnh nhi."
-    },
-    {
-      id: 10,
       category: "hau-can",
       categoryLabel: "Hậu cần & Tổ chức",
       title: "Phông sân khấu",
       unit: "1 cái",
       amount: 500000,
       note: "Phông nền sân khấu chính của chương trình Phiên chợ Xuân 0 đồng Xuân Đinh Mùi 2027."
+    },
+    {
+      id: 10,
+      category: "gian-hang",
+      categoryLabel: "Gian hàng & Văn hóa",
+      title: "Hoạt náo, bong bóng tạo hình tặng trẻ em, trang trí không gian",
+      unit: "1 gói",
+      amount: 1000000,
+      note: "Trang trí hội chợ, hoạt náo và phát bong bóng tạo hình miễn phí cho bệnh nhi."
     },
     {
       id: 11,

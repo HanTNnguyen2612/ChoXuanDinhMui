@@ -150,6 +150,8 @@ button {
   font-size: 1.15rem;
   color: var(--red);
   font-weight: 800;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
 }
 
 .brand-text small {
@@ -358,6 +360,8 @@ button {
   font-weight: 800;
   margin-bottom: 1rem;
   letter-spacing: -0.01em;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
 }
 
 .text-gold {
@@ -447,7 +451,7 @@ button {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  object-position: center;
+  object-position: center 22%;
 }
 
 .hero-image-caption {
@@ -541,6 +545,8 @@ button {
   font-size: 1.55rem;
   font-weight: 800;
   color: var(--red);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
 }
 
 .floating-stat-label {
@@ -589,7 +595,8 @@ button {
   color: var(--red);
   line-height: 1.15;
   margin-bottom: 0.4rem;
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
 }
 
 .impact-title {
@@ -797,6 +804,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 25%;
   transition: transform 0.45s ease;
 }
 
@@ -1493,6 +1501,64 @@ button {
 
 .contact-value:hover { color: var(--red); }
 .contact-link { font-size: 0.95rem; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Khu vực tải bản kế hoạch (đặt tinh tế ở khoảng trống cuối thẻ Liên hệ) */
+.plan-doc-box {
+  margin-top: auto;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.plan-doc-info {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.plan-doc-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.plan-doc-sub {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.btn-plan-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 1.1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--cream);
+  color: var(--red-deep);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-plan-download:hover {
+  border-color: var(--red);
+  background: var(--red-soft);
+  color: var(--red);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1024px) {
+  .plan-doc-box {
+    margin-top: 1.5rem;
+  }
+}
 
 /* Cảnh báo lừa đảo (Anti-scam alert) */
 .scam-alert {
